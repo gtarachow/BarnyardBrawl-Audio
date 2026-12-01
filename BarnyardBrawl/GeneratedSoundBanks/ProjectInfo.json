@@ -1,0 +1,29 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "BarnyardBrawl",
+   "GUID": "{149B95E2-5B17-478B-A313-1A9D88CA72CD}",
+   "Generator": "2026.1.4.9341"
+  },
+  "CacheRoot": "../.cache",
+  "Platforms": [
+   {
+    "Name": "Mac",
+    "GUID": "{9C6217D5-0000-0000-0000-000000000000}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "Mac"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{593D4514-ED17-4B07-8BD4-E5EEF7E8F641}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{D8A6F733-451A-4875-D1EB-9B9E62626AE2}"
+ }
+}

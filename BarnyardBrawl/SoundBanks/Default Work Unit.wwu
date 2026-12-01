@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{4834FFD0-0D23-4DBB-8BC9-66F7088C1E63}" SchemaVersion="139">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{4834FFD0-0D23-4DBB-8BC9-66F7088C1E63}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="SB_Barnyard_Core" ID="{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_MX_Barnyard_Main" ID="{209F0895-6DBF-46ED-B653-AA640AD6A947}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SFX_Chicken_Cluck" ID="{44995F78-025C-4B3C-B4E1-3AAE36442DFA}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

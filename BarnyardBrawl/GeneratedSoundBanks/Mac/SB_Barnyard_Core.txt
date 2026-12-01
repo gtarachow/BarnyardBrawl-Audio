@@ -1,0 +1,8 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3036138990	Play_SFX_Chicken_Cluck			\Default Work Unit\Play_SFX_Chicken_Cluck	
+	3590558473	Play_MX_Barnyard_Main			\Default Work Unit\Play_MX_Barnyard_Main	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	53367617	Zero Point Two	.cache\11\{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem		\Containers\Default Work Unit\MX_Barnyard_Main\Zero Point Two\Zero Point Two		18187292
+	503610620	ChickenCrow_BW_01	.cache\AD\{AD235FA3-BCB8-9BE8-545C-2FF830E34B8B}.wem		\Containers\Default Work Unit\SFX_Chicken_Cluck\ChickenCrow_BW_01		159840
+

@@ -1,0 +1,67 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2319104528",
+    "Type": "User",
+    "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
+    "Language": "SFX",
+    "Hash": "{6CA6E822-6481-71E7-62F2-5968DAA1F316}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
+    "ShortName": "SB_Barnyard_Core",
+    "Path": "SB_Barnyard_Core.bnk",
+    "Media": [
+     {
+      "Id": "53367617",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Zero Point Two.wav",
+      "CachePath": "11/{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem"
+     },
+     {
+      "Id": "503610620",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ChickenCrow_BW.59841.wav",
+      "CachePath": "AD/{AD235FA3-BCB8-9BE8-545C-2FF830E34B8B}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3590558473",
+      "Name": "Play_MX_Barnyard_Main",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_MX_Barnyard_Main",
+      "GUID": "{209F0895-6DBF-46ED-B653-AA640AD6A947}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "53367617"
+       }
+      ]
+     },
+     {
+      "Id": "3036138990",
+      "Name": "Play_SFX_Chicken_Cluck",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SFX_Chicken_Cluck",
+      "GUID": "{44995F78-025C-4B3C-B4E1-3AAE36442DFA}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.72012645",
+      "DurationMax": "0.96125346",
+      "MediaRefs": [
+       {
+        "Id": "503610620"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{0F79CA3E-0799-1FB0-C4D1-4830F76FD779}"
+ }
+}

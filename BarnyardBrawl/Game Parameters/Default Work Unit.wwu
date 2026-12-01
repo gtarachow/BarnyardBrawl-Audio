@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{86D29D43-F031-482C-8191-46E43D037DAF}" SchemaVersion="139">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{86D29D43-F031-482C-8191-46E43D037DAF}" PersistMode="Standalone"/>
+	</GameParameters>
+</WwiseDocument>
