@@ -1,0 +1,8 @@
+# Wwise cache, backups, and user-specific layout files
+.cache/
+.backup/
+*.wsettings
+*.akd
+*.prof
+*.validationcache
+.DS_Store
