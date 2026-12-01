@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
     "Language": "SFX",
-    "Hash": "{6CA6E822-6481-71E7-62F2-5968DAA1F316}",
+    "Hash": "{9D0D46C7-811E-1ABA-9C84-D6523A209FD1}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
     "ShortName": "SB_Barnyard_Core",
     "Path": "SB_Barnyard_Core.bnk",
@@ -22,6 +22,14 @@
       "Location": "Memory",
       "ShortName": "Zero Point Two.wav",
       "CachePath": "11/{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem"
+     },
+     {
+      "Id": "210813480",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FF_AS_pig_oink_pullback.wav",
+      "CachePath": "CC/{CCE6D1D2-4C6C-7735-BAEB-3FDEBB9BAC2C}.wem"
      },
      {
       "Id": "503610620",
@@ -51,17 +59,31 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Play_SFX_Chicken_Cluck",
       "GUID": "{44995F78-025C-4B3C-B4E1-3AAE36442DFA}",
       "DurationType": "OneShot",
-      "DurationMin": "0.72012645",
-      "DurationMax": "0.96125346",
+      "DurationMin": "0.6797089",
+      "DurationMax": "1.0184126",
       "MediaRefs": [
        {
         "Id": "503610620"
+       }
+      ]
+     },
+     {
+      "Id": "3127416368",
+      "Name": "Play_SFX_Pig_Oink",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SFX_Pig_Oink",
+      "GUID": "{D13EF0D7-C70C-4A5F-8683-EAD158F4A1C5}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.7645125",
+      "DurationMax": "0.7645125",
+      "MediaRefs": [
+       {
+        "Id": "210813480"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{0F79CA3E-0799-1FB0-C4D1-4830F76FD779}"
+  "FileHash": "{4BCFE28C-C3B6-D12A-05F5-F980B13AA721}"
  }
 }

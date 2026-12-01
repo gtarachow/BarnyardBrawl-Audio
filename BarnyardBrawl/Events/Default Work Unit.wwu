@@ -25,6 +25,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SFX_Pig_Oink" ID="{D13EF0D7-C70C-4A5F-8683-EAD158F4A1C5}">
+					<ChildrenList>
+						<Action Name="" ID="{E5CBF2EB-ED5F-42C5-9161-A6B36645BE7A}" ShortID="611306182">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Pig_Oink" ID="{409B1A9B-3F27-4AD0-8AFA-5B68EA480E0F}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
