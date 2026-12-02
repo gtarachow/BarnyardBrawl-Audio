@@ -3,6 +3,9 @@ Event	ID	Name			Wwise Object Path	Notes
 	3127416368	Play_SFX_Pig_Oink			\Default Work Unit\Play_SFX_Pig_Oink	
 	3590558473	Play_MX_Barnyard_Main			\Default Work Unit\Play_MX_Barnyard_Main	
 
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	3266994905	RTPC_Mud_Depth			\Default Work Unit\RTPC_Mud_Depth	
+
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	53367617	Zero Point Two	.cache\11\{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem		\Containers\Default Work Unit\MX_Barnyard_Main\Zero Point Two\Zero Point Two		18187292
 	210813480	FF_AS_pig_oink_pullback	.cache\CC\{CCE6D1D2-4C6C-7735-BAEB-3FDEBB9BAC2C}.wem		\Containers\Default Work Unit\SFX_Pig_Oink\FF_AS_pig_oink_pullback		134956

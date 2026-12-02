@@ -253,7 +253,6 @@
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
 											</PropertyList>
-											<ReferenceList/>
 										</Transition>
 									</Custom>
 								</Reference>
@@ -296,6 +295,39 @@
 									<Property Name="TimeMs" Type="Real64" Value="764.512471655329"/>
 								</PropertyList>
 							</Cue>
+						</ObjectList>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{D5BD2D5F-3CC5-4020-88D3-B1EBA71D3825}" ShortID="495081769">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="PlaybackSpeed"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="RTPC_Mud_Depth" ID="{A2A9D1CC-1B17-4E79-8781-21ED0854EFAD}" WorkUnitID="{86D29D43-F031-482C-8191-46E43D037DAF}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{8D275C70-5F00-4963-AB5B-5CC0B334D659}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="1"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>1</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>100</XPos>
+														<YPos>0.70324</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
 						</ObjectList>
 					</ObjectLists>
 				</Segment>

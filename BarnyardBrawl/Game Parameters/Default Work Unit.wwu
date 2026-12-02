@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{86D29D43-F031-482C-8191-46E43D037DAF}" SchemaVersion="139">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{86D29D43-F031-482C-8191-46E43D037DAF}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{86D29D43-F031-482C-8191-46E43D037DAF}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="RTPC_Mud_Depth" ID="{A2A9D1CC-1B17-4E79-8781-21ED0854EFAD}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

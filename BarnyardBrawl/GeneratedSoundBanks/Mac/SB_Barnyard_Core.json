@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
     "Language": "SFX",
-    "Hash": "{9D0D46C7-811E-1ABA-9C84-D6523A209FD1}",
+    "Hash": "{14A26F76-6441-61F4-F962-B33028714FF3}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
     "ShortName": "SB_Barnyard_Core",
     "Path": "SB_Barnyard_Core.bnk",
@@ -81,9 +81,20 @@
        }
       ]
      }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3266994905",
+      "Name": "RTPC_Mud_Depth",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\RTPC_Mud_Depth",
+      "GUID": "{A2A9D1CC-1B17-4E79-8781-21ED0854EFAD}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     }
     ]
    }
   ],
-  "FileHash": "{4BCFE28C-C3B6-D12A-05F5-F980B13AA721}"
+  "FileHash": "{AF1E4B88-0C59-5733-9731-477BBFA6E527}"
  }
 }
