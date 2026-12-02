@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
     "Language": "SFX",
-    "Hash": "{8EEFC8F7-28F2-C15F-1361-897107856EF3}",
+    "Hash": "{7EB95DC1-3A0B-9C26-428A-1DEE1B5C5F85}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
     "ShortName": "SB_Barnyard_Core",
     "Path": "SB_Barnyard_Core.bnk",
@@ -187,6 +187,6 @@
     ]
    }
   ],
-  "FileHash": "{FAACB86F-10B1-856A-F4C2-7098A20B0A81}"
+  "FileHash": "{416B1C6A-276F-3C27-4F4A-75EB7CB6E454}"
  }
 }
