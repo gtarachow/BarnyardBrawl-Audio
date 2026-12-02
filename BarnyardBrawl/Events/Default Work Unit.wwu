@@ -14,23 +14,34 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_MX_Barnyard_Main" ID="{209F0895-6DBF-46ED-B653-AA640AD6A947}">
-					<ChildrenList>
-						<Action Name="" ID="{B4727D9C-CE8D-4AC6-8462-F67EAF1A4CF9}" ShortID="10972386">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="MX_Barnyard_System" ID="{6BC06183-3854-4410-89CA-A51B4A599FD0}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_SFX_Pig_Oink" ID="{D13EF0D7-C70C-4A5F-8683-EAD158F4A1C5}">
 					<ChildrenList>
 						<Action Name="" ID="{E5CBF2EB-ED5F-42C5-9161-A6B36645BE7A}" ShortID="611306182">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="SFX_Pig_Oink" ID="{409B1A9B-3F27-4AD0-8AFA-5B68EA480E0F}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_Barn_Ambience" ID="{15F02066-B332-4C47-894C-9166711327E4}">
+					<ChildrenList>
+						<Action Name="" ID="{4DD22F1D-AAFC-4564-B4D1-C772469EF129}" ShortID="52321384">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Barn_Ambience" ID="{D604A873-75B8-487B-8B19-D5F4B7B9E72F}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MX_Barnyard_System" ID="{9C552BB0-893F-4067-9113-20F8DBA5BE35}">
+					<ChildrenList>
+						<Action Name="" ID="{2C8E1076-26DD-412D-9992-5F9741B4950A}" ShortID="513073354">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MX_Barnyard_System" ID="{6BC06183-3854-4410-89CA-A51B4A599FD0}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
     "Language": "SFX",
-    "Hash": "{979C1E04-051C-30F5-9368-1A15992847F2}",
+    "Hash": "{8EEFC8F7-28F2-C15F-1361-897107856EF3}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
     "ShortName": "SB_Barnyard_Core",
     "Path": "SB_Barnyard_Core.bnk",
@@ -46,14 +46,22 @@
       "Location": "Memory",
       "ShortName": "ChickenCrow_BW.59841.wav",
       "CachePath": "AD/{AD235FA3-BCB8-9BE8-545C-2FF830E34B8B}.wem"
+     },
+     {
+      "Id": "696707480",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BRS_Birds_Farm_Chirpy_Morning.wav",
+      "CachePath": "78/{7819868A-4B0B-D4A3-0246-D812170E50C5}.wem"
      }
     ],
     "Events": [
      {
-      "Id": "3590558473",
-      "Name": "Play_MX_Barnyard_Main",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_MX_Barnyard_Main",
-      "GUID": "{209F0895-6DBF-46ED-B653-AA640AD6A947}",
+      "Id": "329325929",
+      "Name": "Play_MX_Barnyard_System",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_MX_Barnyard_System",
+      "GUID": "{9C552BB0-893F-4067-9113-20F8DBA5BE35}",
       "DurationType": "Infinite",
       "SwitchContainers": [
        {
@@ -94,6 +102,18 @@
           "Id": "498381383"
          }
         ]
+       }
+      ]
+     },
+     {
+      "Id": "2782907480",
+      "Name": "Play_SFX_Barn_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_SFX_Barn_Ambience",
+      "GUID": "{15F02066-B332-4C47-894C-9166711327E4}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "696707480"
        }
       ]
      },
@@ -167,6 +187,6 @@
     ]
    }
   ],
-  "FileHash": "{9F9449D7-C122-224D-3649-D539FDD58058}"
+  "FileHash": "{FAACB86F-10B1-856A-F4C2-7098A20B0A81}"
  }
 }
