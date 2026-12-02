@@ -5,9 +5,10 @@
 			<ChildrenList>
 				<SoundBank Name="SB_Barnyard_Core" ID="{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}">
 					<ObjectInclusionList>
-						<ObjectRef Name="Play_MX_Barnyard_Main" ID="{209F0895-6DBF-46ED-B653-AA640AD6A947}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MX_Barnyard_System" ID="{9C552BB0-893F-4067-9113-20F8DBA5BE35}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SFX_Pig_Oink" ID="{D13EF0D7-C70C-4A5F-8683-EAD158F4A1C5}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SFX_Chicken_Cluck" ID="{44995F78-025C-4B3C-B4E1-3AAE36442DFA}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SFX_Barn_Ambience" ID="{15F02066-B332-4C47-894C-9166711327E4}" WorkUnitID="{506A7C8E-F7E6-4807-BEB4-276487B61749}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

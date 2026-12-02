@@ -233,7 +233,6 @@
 									<PropertyList>
 										<Property Name="IsFolder" Type="bool" Value="True"/>
 									</PropertyList>
-									<ReferenceList/>
 									<ChildrenList>
 										<Transition Name="Transition" ID="{E7CFA564-A473-4FB5-AF6C-C71B7588255B}">
 											<PropertyList>
@@ -283,7 +282,6 @@
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
 											</PropertyList>
-											<ReferenceList/>
 											<ChildrenList>
 												<Transition Name="Transition" ID="{7D2DF9CF-639F-4F65-A431-9038CB781064}"/>
 											</ChildrenList>
@@ -462,7 +460,6 @@
 											<PropertyList>
 												<Property Name="IsFolder" Type="bool" Value="True"/>
 											</PropertyList>
-											<ReferenceList/>
 											<ChildrenList>
 												<Transition Name="Transition" ID="{AAF52A81-D790-4DF3-9E59-9DF7BAE5472F}"/>
 											</ChildrenList>
@@ -497,7 +494,6 @@
 															<PropertyList>
 																<Property Name="IsFolder" Type="bool" Value="True"/>
 															</PropertyList>
-															<ReferenceList/>
 														</Transition>
 													</Custom>
 												</Reference>
@@ -642,6 +638,36 @@
 						</ObjectList>
 					</ObjectLists>
 				</MusicSwitchContainer>
+				<Sound Name="SFX_Barn_Ambience" ID="{D604A873-75B8-487B-8B19-D5F4B7B9E72F}" ShortID="477842377">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-10</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{568F73D9-90EE-4717-8EFA-14475753D762}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{B89B1F3F-4719-48A9-8049-138CA09F5D0A}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="BRS_Birds_Farm_Chirpy_Morning" ID="{4CBECCBA-60F5-49A4-99B2-E5058833524A}">
+							<Language>SFX</Language>
+							<AudioFile>BRS_Birds_Farm_Chirpy_Morning.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="696707480"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="BRS_Birds_Farm_Chirpy_Morning" ID="{4CBECCBA-60F5-49A4-99B2-E5058833524A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
