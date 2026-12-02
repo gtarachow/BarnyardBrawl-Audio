@@ -10,18 +10,18 @@
     "Type": "User",
     "GUID": "{BC55B17F-2488-48C4-ABD2-90F7962FDBA6}",
     "Language": "SFX",
-    "Hash": "{14A26F76-6441-61F4-F962-B33028714FF3}",
+    "Hash": "{979C1E04-051C-30F5-9368-1A15992847F2}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SB_Barnyard_Core",
     "ShortName": "SB_Barnyard_Core",
     "Path": "SB_Barnyard_Core.bnk",
     "Media": [
      {
-      "Id": "53367617",
+      "Id": "19656298",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "Zero Point Two.wav",
-      "CachePath": "11/{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem"
+      "ShortName": "MX_Barnyard_Main_120 BPM_v2.wav",
+      "CachePath": "F7/{F7789D31-5D04-A428-DA8F-B0D5503FCAE1}.wem"
      },
      {
       "Id": "210813480",
@@ -30,6 +30,14 @@
       "Location": "Memory",
       "ShortName": "FF_AS_pig_oink_pullback.wav",
       "CachePath": "CC/{CCE6D1D2-4C6C-7735-BAEB-3FDEBB9BAC2C}.wem"
+     },
+     {
+      "Id": "498381383",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MX_Frenzy_Main_145 bpm.wav",
+      "CachePath": "60/{60CB8883-D5DC-DC89-4394-67A8B10C620A}.wem"
      },
      {
       "Id": "503610620",
@@ -47,9 +55,45 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Play_MX_Barnyard_Main",
       "GUID": "{209F0895-6DBF-46ED-B653-AA640AD6A947}",
       "DurationType": "Infinite",
-      "MediaRefs": [
+      "SwitchContainers": [
        {
-        "Id": "53367617"
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "748895195",
+         "GUID": "{C731E79D-1095-4403-A3EC-DA856265C8B4}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "19656298"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "579523862",
+         "GUID": "{E7E8E513-2449-43CD-885B-ADC2CF6E94E4}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "19656298"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "4091656514",
+         "Id": "3250538011",
+         "GUID": "{6126D674-BD53-4D74-A138-72775DD789A6}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "498381383"
+         }
+        ]
        }
       ]
      },
@@ -92,9 +136,37 @@
       "Max": "100",
       "DefaultValue": "0"
      }
+    ],
+    "StateGroups": [
+     {
+      "Id": "4091656514",
+      "Name": "GameState",
+      "ObjectPath": "\\States\\Default Work Unit\\GameState",
+      "GUID": "{9969B6DB-53A1-4B0D-AEC9-091E98CC42EA}",
+      "States": [
+       {
+        "Id": "579523862",
+        "Name": "Explore",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Explore",
+        "GUID": "{E7E8E513-2449-43CD-885B-ADC2CF6E94E4}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
+        "GUID": "{C731E79D-1095-4403-A3EC-DA856265C8B4}"
+       },
+       {
+        "Id": "3250538011",
+        "Name": "Frenzy",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Frenzy",
+        "GUID": "{6126D674-BD53-4D74-A138-72775DD789A6}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{AF1E4B88-0C59-5733-9731-477BBFA6E527}"
+  "FileHash": "{9F9449D7-C122-224D-3649-D539FDD58058}"
  }
 }

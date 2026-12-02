@@ -3,11 +3,20 @@ Event	ID	Name			Wwise Object Path	Notes
 	3127416368	Play_SFX_Pig_Oink			\Default Work Unit\Play_SFX_Pig_Oink	
 	3590558473	Play_MX_Barnyard_Main			\Default Work Unit\Play_MX_Barnyard_Main	
 
+State Group	ID	Name			Wwise Object Path	Notes
+	4091656514	GameState			\Default Work Unit\GameState	
+
+State	ID	Name	State Group			Notes
+	579523862	Explore	GameState			
+	748895195	None	GameState			
+	3250538011	Frenzy	GameState			
+
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	3266994905	RTPC_Mud_Depth			\Default Work Unit\RTPC_Mud_Depth	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	53367617	Zero Point Two	.cache\11\{11D7D67B-CB31-A28F-D975-EF77A64AECEB}.wem		\Containers\Default Work Unit\MX_Barnyard_Main\Zero Point Two\Zero Point Two		18187292
+	19656298	MX_Barnyard_Main_120 BPM_v2	.cache\F7\{F7789D31-5D04-A428-DA8F-B0D5503FCAE1}.wem		\Containers\Default Work Unit\MX_Barnyard_System\MX_Explore_Playlist\MX_Barnyard_Main_120 BPM_v2\MX_Barnyard_Main_120 BPM_v2		3840096
 	210813480	FF_AS_pig_oink_pullback	.cache\CC\{CCE6D1D2-4C6C-7735-BAEB-3FDEBB9BAC2C}.wem		\Containers\Default Work Unit\SFX_Pig_Oink\FF_AS_pig_oink_pullback		134956
+	498381383	MX_Frenzy_Main_145 bpm	.cache\60\{60CB8883-D5DC-DC89-4394-67A8B10C620A}.wem		\Containers\Default Work Unit\MX_Barnyard_System\MX_Frenzy_Playlist\MX_Frenzy_Main_145 bpm\MX_Frenzy_Main_145 bpm		2860236
 	503610620	ChickenCrow_BW_01	.cache\AD\{AD235FA3-BCB8-9BE8-545C-2FF830E34B8B}.wem		\Containers\Default Work Unit\SFX_Chicken_Cluck\ChickenCrow_BW_01		159840
 

@@ -19,7 +19,7 @@
 						<Action Name="" ID="{B4727D9C-CE8D-4AC6-8462-F67EAF1A4CF9}" ShortID="10972386">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="MX_Barnyard_Main" ID="{3C5AEA58-DC9A-4661-AB7D-73B2FD4DD3F2}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
+									<ObjectRef Name="MX_Barnyard_System" ID="{6BC06183-3854-4410-89CA-A51B4A599FD0}" WorkUnitID="{0478DF56-D28D-4B35-9350-44A7B457D5C0}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

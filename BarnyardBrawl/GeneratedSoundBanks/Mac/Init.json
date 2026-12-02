@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{1E1EAD39-0C9F-5D70-E8DE-11B82CF9EB4F}",
+    "Hash": "{6AD37C43-36C5-819C-97F4-BFE4C5A8F2F5}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -141,6 +141,34 @@
       "Min": "0",
       "Max": "100",
       "DefaultValue": "6"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "4091656514",
+      "Name": "GameState",
+      "ObjectPath": "\\States\\Default Work Unit\\GameState",
+      "GUID": "{9969B6DB-53A1-4B0D-AEC9-091E98CC42EA}",
+      "States": [
+       {
+        "Id": "579523862",
+        "Name": "Explore",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Explore",
+        "GUID": "{E7E8E513-2449-43CD-885B-ADC2CF6E94E4}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
+        "GUID": "{C731E79D-1095-4403-A3EC-DA856265C8B4}"
+       },
+       {
+        "Id": "3250538011",
+        "Name": "Frenzy",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\Frenzy",
+        "GUID": "{6126D674-BD53-4D74-A138-72775DD789A6}"
+       }
+      ]
      }
     ],
     "AcousticTextures": [
@@ -622,6 +650,6 @@
     ]
    }
   ],
-  "FileHash": "{D4DED30E-CFE6-01A6-6493-64D9EA35089A}"
+  "FileHash": "{2216CFAE-9E87-8209-729B-9C038E53DF0E}"
  }
 }
